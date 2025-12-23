@@ -1,0 +1,17 @@
+{
+  "name": "colabimk-api-validation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test-api": "node test.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "express": "^4.19.2",
+    "express-validator": "^7.0.1",
+    "joi": "^17.13.1"
+  }
+}
